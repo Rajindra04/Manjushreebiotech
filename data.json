@@ -1,0 +1,941 @@
+{
+  "brand": {
+    "name": "Manjushree Biotech",
+    "tag": "Research · Consultation · Trading",
+    "logoUrl": "",
+    "footer": "A Nepal-based biotechnology company: research and development, consultation and trading for laboratories."
+  },
+  "contact": {
+    "heading": "Get in touch",
+    "email": "info@manjushreebiotech.com.np",
+    "location": "Kathmandu, Nepal",
+    "phone": "Add phone number"
+  },
+  "pages": {
+    "home": {
+      "title": "Biotechnology research, consultation and trading",
+      "desc": "Manjushree Biotech is a Nepal-based biotechnology company offering ISO consultation, pipette calibration and laboratory trading, building toward molecular research and diagnostics.",
+      "hero": {
+        "label": "Biotechnology · Nepal",
+        "title": "Research, consultation and trading for Nepal's laboratories",
+        "subtitle": "Manjushree Biotech was founded for research and development alongside trading. Today we guide laboratories to ISO standards, calibrate their pipettes and supply quality products, while building toward molecular research and diagnostics.",
+        "actions": [
+          {
+            "label": "Explore services",
+            "href": "services.html",
+            "style": "solid"
+          },
+          {
+            "label": "Talk to us",
+            "href": "contact.html",
+            "style": "ghost"
+          }
+        ],
+        "chips": [
+          {
+            "label": "ISO consultation",
+            "status": "available"
+          },
+          {
+            "label": "Trading",
+            "status": "available"
+          },
+          {
+            "label": "Pipette calibration",
+            "status": "available"
+          },
+          {
+            "label": "Molecular research consultation",
+            "status": "planned"
+          },
+          {
+            "label": "Genomics diagnostic consultation",
+            "status": "planned"
+          },
+          {
+            "label": "LIMS installation",
+            "status": "planned"
+          },
+          {
+            "label": "Research & development",
+            "status": "planned"
+          }
+        ],
+        "illus": "lotus"
+      },
+      "sections": [
+        {
+          "type": "split",
+          "label": "The company",
+          "heading": "Built for research, sustained by service",
+          "text": "Manjushree Biotech is a Nepal-based biotechnology company, established with two aims in mind: research and development, and trading.\n\nRight now we provide ISO consultation, laboratory trading and pipette calibration. That day-to-day work keeps us close to how laboratories actually run, and it funds and informs the molecular research and diagnostic development we are building toward.",
+          "sideHeading": "What guides us",
+          "checks": [
+            "Practical solutions built for how a laboratory really runs",
+            "Laboratory-grade rigour, applied the same way to every service",
+            "Growing deliberately: services first, research next",
+            "Hands-on laboratory and diagnostics experience behind every engagement"
+          ]
+        },
+        {
+          "type": "cards",
+          "alt": true,
+          "label": "What we do",
+          "heading": "Services and products",
+          "intro": "From quality systems to supplies, one team supporting laboratories and polyclinics across Nepal.",
+          "items": [
+            {
+              "title": "Consultation",
+              "desc": "ISO consultation, molecular research consultation, and molecular and genomics diagnostic consultation.",
+              "href": "consultation.html",
+              "cta": "See consultation",
+              "status": "available",
+              "illus": "lotus"
+            },
+            {
+              "title": "Laboratory equipment & pipette calibration",
+              "desc": "Pipette calibration and equipment support so your measurements can be trusted.",
+              "href": "services.html#calibration",
+              "cta": "See calibration",
+              "status": "available",
+              "illus": "calibration"
+            },
+            {
+              "title": "LIMS software installation",
+              "desc": "Laboratory information management software set up for laboratories and polyclinics.",
+              "href": "services.html#lims",
+              "cta": "See LIMS",
+              "status": "planned",
+              "illus": "lims"
+            },
+            {
+              "title": "Trading",
+              "desc": "Sourcing and supply of laboratory equipment, reagents, kits and biosafety consumables.",
+              "href": "trading.html",
+              "cta": "Explore trading",
+              "status": "available",
+              "illus": "trading"
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "label": "How an ISO engagement runs",
+          "heading": "Gap assessment to audit readiness",
+          "intro": "Every laboratory we work with moves through the same four stages, adapted to where it starts.",
+          "items": [
+            {
+              "title": "Gap assessment",
+              "desc": "Review current practice against the standard and agree priorities."
+            },
+            {
+              "title": "Documentation",
+              "desc": "Quality manual, procedures, SOPs, forms and records."
+            },
+            {
+              "title": "Implementation",
+              "desc": "Put the system to work with risk assessment and hands-on training."
+            },
+            {
+              "title": "Audit readiness",
+              "desc": "Mock audit, corrective-action support and internal audit training."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "heading": "Let's build a better laboratory",
+          "text": "Tell us where your laboratory is today and what you want to reach.",
+          "button": "Talk to us",
+          "href": "contact.html"
+        }
+      ]
+    },
+    "consultation": {
+      "title": "Consultation",
+      "desc": "ISO, molecular research and molecular & genomics diagnostic consultation from Manjushree Biotech, Nepal.",
+      "hero": {
+        "label": "Services · Consultation",
+        "title": "Consultation for laboratories and researchers",
+        "subtitle": "Practical, hands-on guidance across three areas: laboratory quality systems, molecular research, and molecular and genomics diagnostics.",
+        "actions": [],
+        "illus": "lotus"
+      },
+      "sections": [
+        {
+          "type": "cards",
+          "label": "Areas",
+          "heading": "Three consultation services",
+          "intro": "Start with the area closest to your need. Each one can also be combined with the others.",
+          "items": [
+            {
+              "title": "ISO consultation",
+              "desc": "ISO 15189:2022 accreditation, biosafety and biosecurity, and laboratory waste management, from gap assessment to audit readiness.",
+              "href": "iso-consultation.html",
+              "cta": "ISO consultation",
+              "status": "available",
+              "illus": "iso"
+            },
+            {
+              "title": "Molecular research consultation",
+              "desc": "Study design, molecular methods and data planning for research groups and students.",
+              "href": "molecular-research-consultation.html",
+              "cta": "Molecular research",
+              "status": "planned",
+              "illus": "research"
+            },
+            {
+              "title": "Molecular & genomics diagnostic consultation",
+              "desc": "Test development, NGS workflows and laboratory set-up for molecular and genomic diagnostics.",
+              "href": "genomics-diagnostic-consultation.html",
+              "cta": "Diagnostic consultation",
+              "status": "planned",
+              "illus": "genomics"
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "label": "How we work",
+          "heading": "Practical, customised, compliance-focused",
+          "text": "Every engagement starts from where your laboratory is today. We keep the work hands-on and documented, so your team can sustain it after we leave.",
+          "sideHeading": "Our approach",
+          "checks": [
+            "Laboratory-specific solutions",
+            "Experienced professional support",
+            "Practical, hands-on training",
+            "Documentation & implementation assistance",
+            "Risk-based approach",
+            "Continuous improvement focus"
+          ]
+        },
+        {
+          "type": "cta",
+          "heading": "Not sure which one you need?",
+          "text": "Describe your laboratory or project and we will point you to the right starting place.",
+          "button": "Talk to us",
+          "href": "contact.html"
+        }
+      ]
+    },
+    "iso": {
+      "title": "ISO consultation",
+      "desc": "ISO 15189:2022 medical laboratory accreditation, biosafety and biosecurity, and laboratory waste management consultation in Nepal.",
+      "hero": {
+        "label": "Consultation · Available now",
+        "title": "ISO consultation",
+        "subtitle": "Quality laboratories. Safer workplaces. Better outcomes. Three packages covering accreditation, biosafety and waste management: practical, customised and compliance-focused.",
+        "actions": [
+          {
+            "label": "Request ISO consultation",
+            "href": "contact.html",
+            "style": "solid"
+          },
+          {
+            "label": "All consultation",
+            "href": "consultation.html",
+            "style": "ghost"
+          }
+        ],
+        "illus": "iso"
+      },
+      "sections": [
+        {
+          "type": "packages",
+          "label": "Packages",
+          "heading": "Three ways we can help",
+          "intro": "",
+          "items": [
+            {
+              "ref": "Package 01",
+              "title": "ISO 15189:2022 — medical laboratory quality management",
+              "intro": "Building a strong and sustainable quality management system.",
+              "groups": [
+                {
+                  "label": "Documentation",
+                  "items": [
+                    "Quality Manual (QM)",
+                    "Quality System Procedures (QSP)",
+                    "Standard Operating Procedures (SOPs)",
+                    "Forms & records"
+                  ]
+                },
+                {
+                  "label": "Assessment & implementation",
+                  "items": [
+                    "ISO 15189:2022 gap assessment",
+                    "Documentation implementation",
+                    "Risk assessment & management"
+                  ]
+                },
+                {
+                  "label": "Audit readiness",
+                  "items": [
+                    "Mock audit",
+                    "Nonconformity & corrective action support",
+                    "Internal audit training"
+                  ]
+                }
+              ],
+              "status": "available"
+            },
+            {
+              "ref": "Package 02",
+              "title": "Biosafety & biosecurity",
+              "intro": "Strengthening a laboratory's biosafety and biorisk management system.",
+              "groups": [
+                {
+                  "label": "Biosafety & biorisk",
+                  "items": [
+                    "Biosafety & biosecurity",
+                    "Biorisk assessment",
+                    "Spill management",
+                    "Emergency response"
+                  ]
+                },
+                {
+                  "label": "Safe sample management",
+                  "items": [
+                    "Sample packaging",
+                    "Sample transportation",
+                    "Safe handling of biological materials"
+                  ]
+                },
+                {
+                  "label": "Occupational safety",
+                  "items": [
+                    "Fire safety & drill",
+                    "Electrical safety",
+                    "First aid",
+                    "Occupational vaccination"
+                  ]
+                },
+                {
+                  "label": "Additional support (if required)",
+                  "items": [
+                    "Biobank documentation & training"
+                  ]
+                }
+              ],
+              "status": "available"
+            },
+            {
+              "ref": "Package 03",
+              "title": "Laboratory waste management",
+              "intro": "",
+              "groups": [
+                {
+                  "label": "Waste services",
+                  "items": [
+                    "Waste collection & transportation",
+                    "Safe waste disposal"
+                  ]
+                },
+                {
+                  "label": "Staff training",
+                  "items": [
+                    "Waste segregation",
+                    "Waste treatment",
+                    "Spill management"
+                  ]
+                },
+                {
+                  "label": "Disinfection",
+                  "items": [
+                    "Disinfectant preparation",
+                    "Safe & appropriate utilization",
+                    "Practical demonstration & training"
+                  ]
+                }
+              ],
+              "status": "available"
+            }
+          ]
+        },
+        {
+          "type": "split",
+          "label": "How we work",
+          "heading": "Practical, customised, compliance-focused",
+          "text": "Every engagement starts from where your laboratory is today. We keep the work hands-on and documented, so your team can sustain it after we leave.",
+          "sideHeading": "Our approach",
+          "checks": [
+            "Laboratory-specific solutions",
+            "Experienced professional support",
+            "Practical, hands-on training",
+            "Documentation & implementation assistance",
+            "Risk-based approach",
+            "Continuous improvement focus"
+          ]
+        },
+        {
+          "type": "cta",
+          "heading": "Let's build a better laboratory",
+          "text": "Gap assessment, documentation and audit readiness, built around your laboratory.",
+          "button": "Talk to us",
+          "href": "contact.html"
+        }
+      ]
+    },
+    "molecular": {
+      "title": "Molecular research consultation",
+      "desc": "Molecular research consultation: study design, PCR/qPCR and NGS methods, and data planning, from Manjushree Biotech.",
+      "hero": {
+        "label": "Consultation · Planned",
+        "title": "Molecular research consultation",
+        "subtitle": "Support for research groups, students and laboratories planning molecular studies, from the first question to a workable protocol.",
+        "actions": [
+          {
+            "label": "Register your interest",
+            "href": "contact.html",
+            "style": "solid"
+          },
+          {
+            "label": "All consultation",
+            "href": "consultation.html",
+            "style": "ghost"
+          }
+        ],
+        "illus": "research"
+      },
+      "sections": [
+        {
+          "type": "packages",
+          "label": "Scope",
+          "heading": "What the consultation can cover",
+          "intro": "Scope is agreed with you for each project. This is the starting list.",
+          "items": [
+            {
+              "ref": "Area 01",
+              "title": "Study and experimental design",
+              "intro": "Getting the question, controls and sample plan right before any bench work starts.",
+              "status": "planned",
+              "groups": [
+                {
+                  "label": "Planning",
+                  "items": [
+                    "Research question and objectives",
+                    "Experimental design and controls",
+                    "Sample collection and handling plan"
+                  ]
+                },
+                {
+                  "label": "Compliance",
+                  "items": [
+                    "Biosafety considerations",
+                    "Documentation and record keeping"
+                  ]
+                }
+              ]
+            },
+            {
+              "ref": "Area 02",
+              "title": "Molecular methods",
+              "intro": "Choosing, designing and optimising the methods that fit your study.",
+              "status": "planned",
+              "groups": [
+                {
+                  "label": "PCR and qPCR",
+                  "items": [
+                    "Primer and probe design",
+                    "Assay optimisation",
+                    "Troubleshooting"
+                  ]
+                },
+                {
+                  "label": "Sequencing",
+                  "items": [
+                    "NGS workflow planning",
+                    "Library and run planning"
+                  ]
+                }
+              ]
+            },
+            {
+              "ref": "Area 03",
+              "title": "Data and reporting",
+              "intro": "Planning how results will be analysed and written up.",
+              "status": "planned",
+              "groups": [
+                {
+                  "label": "Analysis",
+                  "items": [
+                    "Data analysis planning",
+                    "Quality control of results"
+                  ]
+                },
+                {
+                  "label": "Writing",
+                  "items": [
+                    "Methods sections",
+                    "Support with reports and proposals"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "heading": "Planning a molecular study?",
+          "text": "Tell us about your project and we will discuss how we can help.",
+          "button": "Register your interest",
+          "href": "contact.html"
+        }
+      ]
+    },
+    "genomics": {
+      "title": "Molecular & genomics diagnostic consultation",
+      "desc": "Consultation on molecular and genomic diagnostics: assay development, NGS workflows and laboratory set-up in Nepal.",
+      "hero": {
+        "label": "Consultation · Planned",
+        "title": "Molecular & genomics diagnostic consultation",
+        "subtitle": "Guidance for laboratories and clinics building or improving molecular and genomic testing, from assay selection to quality-assured workflows.",
+        "actions": [
+          {
+            "label": "Register your interest",
+            "href": "contact.html",
+            "style": "solid"
+          },
+          {
+            "label": "All consultation",
+            "href": "consultation.html",
+            "style": "ghost"
+          }
+        ],
+        "illus": "genomics"
+      },
+      "sections": [
+        {
+          "type": "packages",
+          "label": "Scope",
+          "heading": "What the consultation can cover",
+          "intro": "Scope is agreed with you for each laboratory. This is the starting list.",
+          "items": [
+            {
+              "ref": "Area 01",
+              "title": "Test development and validation",
+              "intro": "Selecting and establishing molecular tests that fit your laboratory.",
+              "status": "planned",
+              "groups": [
+                {
+                  "label": "Assays",
+                  "items": [
+                    "Assay selection and design",
+                    "Primer and panel design"
+                  ]
+                },
+                {
+                  "label": "Validation",
+                  "items": [
+                    "Validation and verification planning",
+                    "Quality control and controls"
+                  ]
+                }
+              ]
+            },
+            {
+              "ref": "Area 02",
+              "title": "Laboratory set-up and workflow",
+              "intro": "Laying out a molecular laboratory so it runs cleanly and safely.",
+              "status": "planned",
+              "groups": [
+                {
+                  "label": "Set-up",
+                  "items": [
+                    "Workflow and space planning",
+                    "Equipment and consumables planning"
+                  ]
+                },
+                {
+                  "label": "Safety",
+                  "items": [
+                    "Contamination control",
+                    "Biosafety procedures"
+                  ]
+                }
+              ]
+            },
+            {
+              "ref": "Area 03",
+              "title": "Genomic testing and surveillance",
+              "intro": "Planning sequencing-based testing and reporting.",
+              "status": "planned",
+              "groups": [
+                {
+                  "label": "NGS",
+                  "items": [
+                    "NGS workflow planning",
+                    "Bioinformatics pipeline planning"
+                  ]
+                },
+                {
+                  "label": "Reporting",
+                  "items": [
+                    "Result interpretation and reporting",
+                    "Data management"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "heading": "Building a diagnostic capability?",
+          "text": "Talk to us about your laboratory and the tests you want to offer.",
+          "button": "Register your interest",
+          "href": "contact.html"
+        }
+      ]
+    },
+    "services": {
+      "title": "Services",
+      "desc": "Consultation, laboratory equipment and pipette calibration, and LIMS software installation for laboratories and polyclinics in Nepal.",
+      "hero": {
+        "label": "Services",
+        "title": "What we do for laboratories",
+        "subtitle": "Consultation, calibration and software, supporting laboratories and polyclinics from set-up through routine operation.",
+        "actions": [
+          {
+            "label": "Talk to us",
+            "href": "contact.html",
+            "style": "solid"
+          },
+          {
+            "label": "Trading",
+            "href": "trading.html",
+            "style": "ghost"
+          }
+        ],
+        "illus": "lotus"
+      },
+      "sections": [
+        {
+          "type": "cards",
+          "id": "consultation",
+          "label": "Consultation",
+          "heading": "Consultation",
+          "intro": "Three areas of expert guidance.",
+          "items": [
+            {
+              "title": "ISO consultation",
+              "desc": "ISO 15189:2022, biosafety and biosecurity, laboratory waste management.",
+              "href": "iso-consultation.html",
+              "cta": "Details",
+              "status": "available",
+              "illus": "iso"
+            },
+            {
+              "title": "Molecular research consultation",
+              "desc": "Study design, molecular methods and data planning.",
+              "href": "molecular-research-consultation.html",
+              "cta": "Details",
+              "status": "planned",
+              "illus": "research"
+            },
+            {
+              "title": "Molecular & genomics diagnostic consultation",
+              "desc": "Test development, NGS workflows and laboratory set-up.",
+              "href": "genomics-diagnostic-consultation.html",
+              "cta": "Details",
+              "status": "planned",
+              "illus": "genomics"
+            }
+          ]
+        },
+        {
+          "type": "packages",
+          "alt": true,
+          "id": "calibration",
+          "label": "Equipment",
+          "heading": "Laboratory equipment & pipette calibration",
+          "intro": "Reliable results start with instruments that measure correctly.",
+          "items": [
+            {
+              "title": "Pipette calibration",
+              "intro": "Performance checks and calibration of laboratory pipettes, with documented records for your quality system.",
+              "status": "available",
+              "groups": [
+                {
+                  "label": "Pipettes",
+                  "items": [
+                    "Single-channel and multichannel pipettes",
+                    "Calibration records for your quality system",
+                    "Regular recalibration schedule"
+                  ]
+                },
+                {
+                  "label": "Why it matters",
+                  "items": [
+                    "Accurate, repeatable measurements",
+                    "Support for ISO 15189 readiness"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Laboratory equipment support",
+              "intro": "Equipment can be sourced through our trading service, with technical advice on selection.",
+              "status": "available",
+              "groups": [
+                {
+                  "label": "Support",
+                  "items": [
+                    "Equipment sourcing through Trading",
+                    "Technical advice on selection",
+                    "Ask us about other equipment calibration needs"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "packages",
+          "id": "lims",
+          "label": "Software",
+          "heading": "LIMS software installation",
+          "intro": "Laboratory information management software for laboratories and polyclinics.",
+          "items": [
+            {
+              "title": "LIMS installation and set-up",
+              "intro": "A practical installation, configured to how your laboratory works.",
+              "status": "planned",
+              "groups": [
+                {
+                  "label": "Set-up",
+                  "items": [
+                    "Requirements review",
+                    "Installation and configuration",
+                    "User accounts and roles"
+                  ]
+                },
+                {
+                  "label": "Workflow",
+                  "items": [
+                    "Test catalogue set-up",
+                    "Sample tracking",
+                    "Report templates"
+                  ]
+                },
+                {
+                  "label": "Handover",
+                  "items": [
+                    "Staff training",
+                    "Documentation",
+                    "Post-installation support"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "heading": "Need support for your laboratory?",
+          "text": "Tell us what you are working on and we will suggest where to start.",
+          "button": "Talk to us",
+          "href": "contact.html"
+        }
+      ]
+    },
+    "trading": {
+      "title": "Trading",
+      "desc": "Sourcing and supply of laboratory equipment, reagents, diagnostic kits and biosafety consumables across Nepal.",
+      "hero": {
+        "label": "Trading · Available now",
+        "title": "Trading & distribution",
+        "subtitle": "Reliable sourcing and supply of laboratory and biotechnology products for hospitals, diagnostic laboratories, and research institutions.",
+        "actions": [
+          {
+            "label": "Request a quote",
+            "href": "contact.html",
+            "style": "solid"
+          },
+          {
+            "label": "Services",
+            "href": "services.html",
+            "style": "ghost"
+          }
+        ],
+        "illus": "trading"
+      },
+      "sections": [
+        {
+          "type": "cards",
+          "label": "Product categories",
+          "heading": "What we supply",
+          "intro": "Tell us what you need; if it is not listed, we can usually source it.",
+          "items": [
+            {
+              "title": "Laboratory equipment & instruments",
+              "desc": "Bench and diagnostic equipment for clinical and research laboratories."
+            },
+            {
+              "title": "Reagents & consumables",
+              "desc": "Molecular biology and general laboratory reagents, plasticware, and consumables."
+            },
+            {
+              "title": "Diagnostic & rapid test kits",
+              "desc": "Testing kits for clinical and field diagnostic use."
+            },
+            {
+              "title": "Biosafety & PPE supplies",
+              "desc": "Personal protective equipment and biosafety materials for laboratory and clinical settings."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "alt": true,
+          "label": "Why source through us",
+          "heading": "Backed by laboratory expertise",
+          "items": [
+            {
+              "title": "Quality-assured sourcing",
+              "desc": "Every product line is chosen with the same rigor we bring to laboratory accreditation work."
+            },
+            {
+              "title": "Nepal-wide distribution",
+              "desc": "Supply to hospitals, diagnostic laboratories, and research institutions across the country."
+            },
+            {
+              "title": "In-house technical understanding",
+              "desc": "Our team's own laboratory and diagnostics background means product recommendations are grounded in how the equipment is actually used."
+            },
+            {
+              "title": "After-sales support",
+              "desc": "Ongoing technical support after supply, not just a one-time transaction."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "heading": "Looking for a product?",
+          "text": "Send us your list and we will come back with options.",
+          "button": "Request a quote",
+          "href": "contact.html"
+        }
+      ]
+    },
+    "research": {
+      "title": "Research & Development",
+      "desc": "Manjushree Biotech was established for research and development. Our roadmap from trading and consultation to molecular and diagnostic R&D.",
+      "hero": {
+        "label": "Research & Development · Planned",
+        "title": "Where the science will happen",
+        "subtitle": "Manjushree Biotech was established with research and development in mind. Trading and consultation are how we serve laboratories today and how we build toward it.",
+        "actions": [
+          {
+            "label": "Talk to us",
+            "href": "contact.html",
+            "style": "solid"
+          }
+        ],
+        "illus": "rnd"
+      },
+      "sections": [
+        {
+          "type": "steps",
+          "label": "The path",
+          "heading": "From supply chain to laboratory bench",
+          "intro": "",
+          "items": [
+            {
+              "title": "Now",
+              "desc": "ISO consultation, trading and pipette calibration for laboratories across Nepal."
+            },
+            {
+              "title": "Next",
+              "desc": "Molecular research and genomics diagnostic consultation, and LIMS installation."
+            },
+            {
+              "title": "Ahead",
+              "desc": "In-house biotech research and diagnostic product development."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "alt": true,
+          "label": "Focus areas",
+          "heading": "What we are building toward",
+          "items": [
+            {
+              "title": "Diagnostic kit development",
+              "desc": "Applying our trading and quality-systems experience toward in-house diagnostic products."
+            },
+            {
+              "title": "Molecular & NGS-based testing",
+              "desc": "Laboratory-based molecular testing capability, built on the same rigor as our accreditation consulting."
+            },
+            {
+              "title": "Biotech product R&D",
+              "desc": "Product development work that grows out of what we learn supplying and auditing Nepal's laboratories."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "heading": "Interested in collaborating?",
+          "text": "We welcome conversations with researchers, laboratories and institutions.",
+          "button": "Talk to us",
+          "href": "contact.html"
+        }
+      ]
+    },
+    "about": {
+      "title": "About",
+      "desc": "About Manjushree Biotech, a Nepal-based biotechnology company founded for research and development and trading.",
+      "hero": {
+        "label": "About us",
+        "title": "About Manjushree Biotech",
+        "subtitle": "A Nepal-based biotechnology company, established for research and development alongside trading.",
+        "actions": [
+          {
+            "label": "Contact us",
+            "href": "contact.html",
+            "style": "solid"
+          }
+        ],
+        "illus": "lotus"
+      },
+      "sections": [
+        {
+          "type": "split",
+          "label": "Our mission",
+          "heading": "Quality is the connecting thread",
+          "text": "Whether we are calibrating a pipette, writing a quality manual, supplying a reagent or, in time, developing a diagnostic product, the standard is the same: laboratory-grade rigour, applied practically.\n\nTrading and consultation fund and inform the research capability we are building, rather than the other way around.",
+          "sideHeading": "What we believe",
+          "checks": [
+            "Practical over theoretical: Solutions built for how a laboratory actually runs, not just what a standard says on paper.",
+            "Built on real laboratory experience: Our approach to trading and consultation is grounded in hands-on laboratory and diagnostics work.",
+            "Growing deliberately: Trading and consultation fund and inform the research capability we're building, rather than the other way around."
+          ]
+        },
+        {
+          "type": "cta",
+          "heading": "Work with us",
+          "text": "Laboratories, researchers and institutions are welcome to get in touch.",
+          "button": "Talk to us",
+          "href": "contact.html"
+        }
+      ]
+    },
+    "contact": {
+      "title": "Contact",
+      "desc": "Contact Manjushree Biotech for consultation, pipette calibration, LIMS or product enquiries.",
+      "hero": {
+        "label": "Get in touch",
+        "title": "Connect with Manjushree Biotech",
+        "subtitle": "For consultation, calibration, LIMS or product enquiries, reach us directly or use the form.",
+        "actions": []
+      },
+      "sections": [
+        {
+          "type": "contact"
+        }
+      ]
+    }
+  }
+}

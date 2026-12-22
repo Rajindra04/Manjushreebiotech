@@ -1,0 +1,17 @@
+name = "manjushree-biotech-admin"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+# Non-secret configuration — edit these to match your repo / domain.
+[vars]
+GITHUB_OWNER = "Rajindra04"
+GITHUB_REPO = "Manjushreebiotech"
+GITHUB_BRANCH = "main"
+# Comma-separated, scheme + host only (no path). Remove the github.io entry after testing.
+ALLOWED_ORIGIN = "https://rajindra04.github.io,https://manjushreebiotech.com.np,https://www.manjushreebiotech.com.np"
+
+# Secrets (DO NOT put real values here — set them with:
+#   wrangler secret put ADMIN_PASSWORD
+#   wrangler secret put GITHUB_TOKEN
+#   wrangler secret put SESSION_SECRET
+# They will NOT appear in this file or in git.
