@@ -700,14 +700,16 @@
             {
               "title": "LIMS installation and set-up",
               "intro": "A practical installation, configured to how your laboratory works.",
-              "status": "planned",
+              "status": "available",
               "groups": [
                 {
                   "label": "Set-up",
                   "items": [
                     "Requirements review",
                     "Installation and configuration",
-                    "User accounts and roles"
+                    "User accounts and roles",
+                    "Demo version available here-demo.manjushreebiotech.com.np",
+                    "*On request acess only"
                   ]
                 },
                 {
