@@ -8,7 +8,7 @@
   "contact": {
     "heading": "Get in touch",
     "email": "info@manjushreebiotech.com.np",
-    "location": "Kathmandu, Nepal",
+    "location": "Mahalaxmi-4, Lalitpur",
     "phone": "+977-9801363460"
   },
   "pages": {
@@ -46,11 +46,11 @@
           },
           {
             "label": "Molecular research consultation",
-            "status": "planned"
+            "status": "available"
           },
           {
             "label": "Genomics diagnostic consultation",
-            "status": "planned"
+            "status": "available"
           },
           {
             "label": "LIMS installation",
